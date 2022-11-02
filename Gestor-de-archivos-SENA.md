@@ -53,9 +53,7 @@ El **Gestor de Archivos SENA** dispone de dos roles con diferentes acciones y/o 
 * Opción de Ocultar columnas.
 * Opción de calcular el tamaño de la carpeta
 * Cambiar de tema (Claro y Oscuro)
-
-
-
+* Crear una nueva contraseña
 
 # Métodos y Herramientas
 
